@@ -1,0 +1,56 @@
+# Dependencias
+node_modules
+yarn.lock
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+logs
+*.log
+
+# Variables de entorno
+.env
+.env.*
+!env.example
+
+# Testing
+coverage
+.nyc_output
+tests
+jest.config.js
+
+# Sistema de control de versiones
+.git
+.gitignore
+
+# Documentación
+README.md
+LICENSE
+CHANGELOG.md
+API.md
+API_DEVICES.md
+# Permitir archivos necesarios para Swagger
+docs
+!src/docs
+!src/adapters/swaggerFallback.js
+
+# Docker
+Dockerfile
+.dockerignore
+railway.json
+
+# IDE y editores
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+tmp
+temp
